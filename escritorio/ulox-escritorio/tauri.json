@@ -1,0 +1,11 @@
+{
+  "version": "0.3.1",
+  "notes": "ULOX 0.3.1",
+  "pub_date": "2026-12-06T00:49:15Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IGZpcm1hIGRlIFVMT1ggKGNsYXZlIFBST1ZJU0lPTkFMIGRlbCBhY3R1YWxpemFkb3IgZGVsIGVzY3JpdG9yaW8pClJVVDk3WXphZVlZRENKT093MjV5WDRidmlqL3pnbHFidU5aVktncmR3VVBjWlZxSFdKZmM1bURQdkZJYjhnRTRucjh3TFBHdzNJcTU0NWQ5YStIWXVZMXY4Nmw1SWtZbDFnaz0KdHJ1c3RlZCBjb21tZW50OiB0aW1lc3RhbXA6MTc5NjUxODE1NglmaWxlOnVsb3gtZXNjcml0b3Jpby1zZXR1cC5leGUJdmVyc2lvbjowLjMuMQpkN1JtOHRHT21XQm9pT3BCWlVwWE9GT0VzWnhJNnlOSi9ETHA5Z3A4eEZpVVd2djllTmNyOWd4NFUxWlNnQis1VUdEZjRmdkhjckloSGZVRlc1andEZz09Cg==",
+      "url": "https://edsitlab.github.io/ulox-descargas/escritorio/ulox-escritorio/0.3.1/ulox-escritorio-setup.exe"
+    }
+  }
+}
